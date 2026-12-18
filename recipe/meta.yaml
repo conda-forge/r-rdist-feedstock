@@ -3,7 +3,7 @@
 
 package:
   name: r-rdist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a9a440ecd2ed6605ff7d20e5b5b2d24ecb818e43dabdbe3aa86da459a9a13fb5
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
